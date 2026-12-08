@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Mini Tv</string>
+    <string name="signin_subtitle">Sign in with your Google account to register &amp; watch Live TV</string>
+    <string name="signin_button">Sign in with Google</string>
+    <string name="signin_signing_in">Signing in…</string>
+    <string name="signin_footer_note">Cloud synced directly via Firebase • Registered users only</string>
+    <string name="menu_open">Open Menu</string>
+    <string name="drawer_welcome_title">MiniTV</string>
+    <string name="drawer_status_active">Active</string>
+    <string name="drawer_status_locked">Locked</string>
+    <string name="drawer_status_free">Free</string>
+    <string name="menu_my_profile">Account</string>
+    <string name="menu_home_feed">Home Feed</string>
+    <string name="menu_my_favorite">My Favorite</string>
+    <string name="menu_about_app">About App</string>
+    <string name="menu_join_telegram">Join Telegram</string>
+    <string name="menu_logout">Logout</string>
+    <string name="category_favorite">Favorite</string>
+</resources>
